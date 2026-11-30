@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class IT26102391Lab10 {
+public class IT26102553Lab10 {
 
     public static void main (String [] args) {
 
